@@ -1,7 +1,7 @@
 <h1 align="center">Justin Jun-Tao Wang</a></h1>
 
 <p align="center"> 
-	<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=04F2F7&center=true&vCenter=true&random=false&width=435&lines=Imperial+College+London+CS+Student;Electronic+Enthusiast;Perfectionist" alt="Typing SVG" /></a>
+	<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=04F2F7&center=true&vCenter=true&random=false&width=435&lines=Imperial+College+London+CS+Student;Electronics+Enthusiast;Perfectionist" alt="Typing SVG" /></a>
 </p>
 
 <a target="_blank" align="center">
