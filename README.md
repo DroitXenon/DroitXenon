@@ -11,21 +11,13 @@
 ## About Me
 
 - 🎓 MSc Computing (Security and Reliability) @ Imperial College London
-
 - 🎓 BMath in Combinatorics & Optimization, Computational Mathematics & Computer Science @ University of Waterloo
-
 - 🔐 Interested in Cybersecurity, Software Engineering, and Machine Learning
-
 - 💻 Passionate about secure systems, full-stack development, and AI-powered applications
-
 - 🖥️ Always exploring new technologies and building practical software
-
 - 📱 Electronics and PC hardware enthusiast
-
 - 📷 Photographer and FPV drone pilot
-
 - 🎮 Gaming creator on [YouTube](https://www.youtube.com/channel/UChjsZRcfC1iEUmGckClNUqg)
-
 - 📫 **droitxenon@outlook.com**
 
 ## Tech Stack
