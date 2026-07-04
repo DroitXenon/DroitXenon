@@ -9,7 +9,7 @@
 </a>
 
 ## About Me
-
+- 🌐 Personal website: **https://droitxenon.com**
 - 🎓 MSc Computing (Security and Reliability) @ Imperial College London
 - 🎓 BMath in Combinatorics & Optimization, Computational Mathematics & Computer Science @ University of Waterloo
 - 🔐 Interested in Cybersecurity, Software Engineering, and Machine Learning
