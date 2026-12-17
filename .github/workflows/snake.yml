@@ -15,6 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+
       - name: Generate snake SVG
         uses: Platane/snk/svg-only@v3
         with:
@@ -22,13 +24,11 @@ jobs:
           outputs: |
             dist/github-snake.svg?color_snake=#3FB950&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
 
-      - name: Fetch trophies in terminal colors
+      - name: Fetch trophies in terminal colors (without Issues)
         run: |
           mkdir -p dist
           curl -fsSL --retry 3 "https://github-trophies.vercel.app/?username=${{ github.repository_owner }}&theme=matrix&no-frame=true&margin-w=8&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" \
-            | sed -e 's/#00ff00/#3FB950/gI' -e 's/#00cc00/#E6E6E6/gI' -e 's/#002200/#1C1C1C/gI' \
-                  -e 's/"#000000"/"#0C0C0C"/gI' -e 's/#e1e4e8/#2E2E2E/gI' -e 's/#178600/#2EA043/gI' \
-            > dist/trophies.svg
+            | python3 .github/scripts/trophies.py > dist/trophies.svg
           grep -q "<svg" dist/trophies.svg
 
       - name: Push SVGs to the output branch
