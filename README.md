@@ -122,26 +122,17 @@
 
 ### `~/socials`
 
-<table>
-  <tr>
-    <td width="60%" valign="middle">
-      <a href="https://droitxenon.com"><img alt="droitxenon.com" src="https://img.shields.io/badge/droitxenon.com-0C0C0C?style=for-the-badge&logo=googlechrome&logoColor=04F2F7"></a><br>
-      <a href="mailto:justin.wang@droitxenon.com"><img alt="justin.wang@droitxenon.com" src="https://img.shields.io/badge/justin.wang%40droitxenon.com-0C0C0C?style=for-the-badge&logo=maildotru&logoColor=3FB950"></a><br>
-      <a href="https://www.linkedin.com/in/juntaojustinwang/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0C0C0C?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiMwQTY2QzIiIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yem0tLjUgMTUuNXYtNS4zYTMuMjYgMy4yNiAwIDAgMC0zLjI2LTMuMjZjLS44NSAwLTEuODQuNTItMi4zMiAxLjN2LTEuMTFoLTIuNzl2OC4zN2gyLjc5di00LjkzYzAtLjc3LjYyLTEuNCAxLjM5LTEuNGExLjQgMS40IDAgMCAxIDEuNCAxLjR2NC45M3pNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3eiIvPjwvc3ZnPg%3D%3D"></a><br>
-      <a href="https://www.youtube.com/channel/UChjsZRcfC1iEUmGckClNUqg"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-0C0C0C?style=for-the-badge&logo=youtube&logoColor=FF0000"></a><br>
-      <a href="https://www.instagram.com/alt2ss/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-0C0C0C?style=for-the-badge&logo=instagram&logoColor=E4405F"></a><br>
-      <img alt="Profile views" src="https://komarev.com/ghpvc/?username=DroitXenon&style=for-the-badge&color=0C0C0C&label=PROFILE+VIEWS">
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img width="260" alt="GIF" src="https://64.media.tumblr.com/43ff1ae84968ffd84606207e9995a78e/tumblr_py4mvbGe6h1tgo74ho1_1280.gif">
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://droitxenon.com"><img alt="droitxenon.com" src="https://img.shields.io/badge/droitxenon.com-0C0C0C?style=for-the-badge&logo=googlechrome&logoColor=04F2F7"></a>
+  <a href="https://www.linkedin.com/in/juntaojustinwang/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0C0C0C?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiMwQTY2QzIiIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yem0tLjUgMTUuNXYtNS4zYTMuMjYgMy4yNiAwIDAgMC0zLjI2LTMuMjZjLS44NSAwLTEuODQuNTItMi4zMiAxLjN2LTEuMTFoLTIuNzl2OC4zN2gyLjc5di00LjkzYzAtLjc3LjYyLTEuNCAxLjM5LTEuNGExLjQgMS40IDAgMCAxIDEuNCAxLjR2NC45M3pNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3eiIvPjwvc3ZnPg%3D%3D"></a>
+  <a href="https://www.youtube.com/channel/UChjsZRcfC1iEUmGckClNUqg"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-0C0C0C?style=for-the-badge&logo=youtube&logoColor=FF0000"></a>
+  <a href="https://www.instagram.com/droitxenon/"><img alt="@droitxenon" src="https://img.shields.io/badge/%40droitxenon-0C0C0C?style=for-the-badge&logo=instagram&logoColor=E4405F"></a>
+  <a href="mailto:justin.wang@droitxenon.com"><img alt="justin.wang@droitxenon.com" src="https://img.shields.io/badge/justin.wang%40droitxenon.com-0C0C0C?style=for-the-badge&logo=maildotru&logoColor=3FB950"></a>
+</p>
 
 ### `~/stats`
 
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=DroitXenon&show_icons=true&count_private=true&rank_icon=github&bg_color=0C0C0C&title_color=3FB950&text_color=E6E6E6&icon_color=04F2F7&hide_border=true">
   <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DroitXenon&layout=donut&langs_count=8&include_all_commits=true&count_private=true&size_weight=0.1&count_weight=0.9&bg_color=0C0C0C&title_color=3FB950&text_color=E6E6E6&icon_color=04F2F7&hide_border=true">
 </p>
 
@@ -156,13 +147,7 @@
 ### `~/trophies`
 
 <p align="center">
-  <img alt="GitHub trophies" src="https://github-trophies.vercel.app/?username=DroitXenon&theme=darkhub&no-frame=true&margin-w=8&row=2&column=7">
-</p>
-
-### `~/quote`
-
-<p align="center">
-  <img alt="Dev quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark">
+  <img alt="GitHub trophies" src="https://github-trophies.vercel.app/?username=DroitXenon&theme=darkhub&no-frame=true&margin-w=8&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C">
 </p>
 
 <p align="center"><code>[process completed]</code> &nbsp;·&nbsp; <a href="https://droitxenon.com">droitxenon.com</a></p>
