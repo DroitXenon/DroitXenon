@@ -140,12 +140,6 @@
   <a href="mailto:justin.wang@droitxenon.com"><img alt="justin.wang@droitxenon.com" src="https://img.shields.io/badge/justin.wang%40droitxenon.com-0C0C0C?style=for-the-badge&logo=maildotru&logoColor=3FB950"></a>
 </p>
 
-### `~/trophies`
-
-<p align="center">
-  <img alt="GitHub trophies" src="https://github-trophies.vercel.app/?username=DroitXenon&theme=darkhub&no-frame=true&margin-w=8&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C">
-</p>
-
 ### `~/stats`
 
 <table align="center">
@@ -159,3 +153,9 @@
     </td>
   </tr>
 </table>
+
+### `~/trophies`
+
+<p align="center">
+  <img alt="GitHub trophies" src="https://raw.githubusercontent.com/DroitXenon/DroitXenon/output/trophies.svg">
+</p>

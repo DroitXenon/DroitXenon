@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile assets
 
 on:
   schedule:
@@ -22,7 +22,16 @@ jobs:
           outputs: |
             dist/github-snake.svg?color_snake=#3FB950&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
 
-      - name: Push SVG to the output branch
+      - name: Fetch trophies in terminal colors
+        run: |
+          mkdir -p dist
+          curl -fsSL --retry 3 "https://github-trophies.vercel.app/?username=${{ github.repository_owner }}&theme=matrix&no-frame=true&margin-w=8&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" \
+            | sed -e 's/#00ff00/#3FB950/gI' -e 's/#00cc00/#E6E6E6/gI' -e 's/#002200/#1C1C1C/gI' \
+                  -e 's/"#000000"/"#0C0C0C"/gI' -e 's/#e1e4e8/#2E2E2E/gI' -e 's/#178600/#2EA043/gI' \
+            > dist/trophies.svg
+          grep -q "<svg" dist/trophies.svg
+
+      - name: Push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
