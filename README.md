@@ -1,17 +1,7 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
-    <img width="100%" alt="Justin Jun-Tao Wang" src="assets/title-light.svg">
-  </picture>
-</p>
+<h1 align="center">Justin Jun-Tao Wang</h1>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=22&pause=1000&color=04F2F7&center=true&vCenter=true&random=false&width=520&lines=Imperial+College+London+CS+Student;Electronics+Enthusiast;Perfectionist">
-      <img alt="Imperial College London CS Student, Electronics Enthusiast, Perfectionist" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=22&pause=1000&color=0A7E8C&center=true&vCenter=true&random=false&width=520&lines=Imperial+College+London+CS+Student;Electronics+Enthusiast;Perfectionist">
-    </picture>
-  </a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=22&pause=1000&color=3FB950&center=true&vCenter=true&random=false&width=520&lines=Imperial+College+London+CS+Student;Electronics+Enthusiast;Perfectionist" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
