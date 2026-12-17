@@ -24,6 +24,9 @@ jobs:
           outputs: |
             dist/github-snake.svg?color_snake=#3FB950&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
 
+      - name: Add background to the snake
+        run: python3 .github/scripts/snake_bg.py dist/github-snake.svg
+
       - name: Fetch B-rank-and-above trophies in terminal colors
         run: |
           mkdir -p dist
