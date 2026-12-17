@@ -141,7 +141,7 @@
 
 ### `~/stats`
 
-<p align="center"><img height="235" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=DroitXenon&card_width=600&card_height=235&border_radius=0&background=0C0C0C&stroke=2E2E2E&ring=3FB950&fire=04F2F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3FB950&sideLabels=E6E6E6&dates=7D8590&hide_border=true"><img height="235" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DroitXenon&layout=donut&langs_count=8&count_private=true&size_weight=0.1&count_weight=0.9&border_radius=0&bg_color=0C0C0C&title_color=3FB950&text_color=E6E6E6&icon_color=04F2F7&hide_border=true"><br><img width="864" alt="Contribution snake" src="https://raw.githubusercontent.com/DroitXenon/DroitXenon/output/github-snake.svg?v=3"></p>
+<p align="center"><img width="69.4%" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=DroitXenon&card_width=600&card_height=235&border_radius=0&background=0C0C0C&stroke=2E2E2E&ring=3FB950&fire=04F2F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3FB950&sideLabels=E6E6E6&dates=7D8590&hide_border=true"><img width="30.6%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DroitXenon&layout=donut&langs_count=8&count_private=true&size_weight=0.1&count_weight=0.9&border_radius=0&bg_color=0C0C0C&title_color=3FB950&text_color=E6E6E6&icon_color=04F2F7&hide_border=true"><br><img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/DroitXenon/DroitXenon/output/github-snake.svg?v=3"></p>
 
 ### `~/trophies`
 
