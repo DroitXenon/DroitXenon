@@ -1,11 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 64" width="380" height="64" role="img" aria-label="Visit droitxenon.com">
   <defs>
-    <linearGradient id="edge" x1="0" y1="0" x2="380" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#3FB950"/>
-      <stop offset="0.5" stop-color="#04F2F7"/>
-      <stop offset="1" stop-color="#3FB950"/>
-    </linearGradient>
   </defs>
-  <rect x="8" y="8" width="364" height="48" rx="24" fill="#0C0C0C" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="8" y="8" width="364" height="48" rx="24" fill="#0C0C0C" stroke="#3FB950" stroke-width="1.5"/>
   <text x="190" y="38" text-anchor="middle" font-family="'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#E6E6E6"><tspan fill="#3FB950">$</tspan> open droitxenon.com  <tspan fill="#3FB950">-&gt;</tspan></text>
 </svg>
