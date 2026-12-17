@@ -152,7 +152,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/DroitXenon/DroitXenon/output/github-snake.svg">
+      <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/DroitXenon/DroitXenon/output/github-snake.svg?v=2">
     </td>
   </tr>
 </table>
@@ -160,5 +160,5 @@
 ### `~/trophies`
 
 <p align="center">
-  <img alt="GitHub trophies" src="https://raw.githubusercontent.com/DroitXenon/DroitXenon/output/trophies.svg">
+  <img alt="GitHub trophies" src="https://raw.githubusercontent.com/DroitXenon/DroitXenon/output/trophies.svg?v=2">
 </p>
