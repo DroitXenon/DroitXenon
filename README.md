@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://droitxenon.com"><img width="340" alt="Visit droitxenon.com" src="assets/visit-button.svg"></a>
+  <a href="https://droitxenon.com"><img width="340" alt="Visit droitxenon.com" src="assets/open-button.svg"></a>
 </p>
 
 <p align="center">
@@ -140,22 +140,22 @@
   <a href="mailto:justin.wang@droitxenon.com"><img alt="justin.wang@droitxenon.com" src="https://img.shields.io/badge/justin.wang%40droitxenon.com-0C0C0C?style=for-the-badge&logo=maildotru&logoColor=3FB950"></a>
 </p>
 
-### `~/stats`
-
-<p align="center">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DroitXenon&layout=donut&card_width=670&langs_count=8&include_all_commits=true&count_private=true&size_weight=0.1&count_weight=0.9&bg_color=0C0C0C&title_color=3FB950&text_color=E6E6E6&icon_color=04F2F7&hide_border=true">
-</p>
-
-<p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=DroitXenon&card_width=720&background=0C0C0C&stroke=2E2E2E&ring=3FB950&fire=04F2F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3FB950&sideLabels=E6E6E6&dates=7D8590&hide_border=true">
-</p>
-
-<p align="center">
-  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/DroitXenon/DroitXenon/output/github-snake.svg">
-</p>
-
 ### `~/trophies`
 
 <p align="center">
   <img alt="GitHub trophies" src="https://github-trophies.vercel.app/?username=DroitXenon&theme=darkhub&no-frame=true&margin-w=8&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C">
 </p>
+
+### `~/stats`
+
+<table align="center">
+  <tr>
+    <td valign="middle">
+      <img width="560" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=DroitXenon&background=0C0C0C&stroke=2E2E2E&ring=3FB950&fire=04F2F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3FB950&sideLabels=E6E6E6&dates=7D8590&hide_border=true"><br>
+      <img width="560" alt="Contribution snake" src="https://raw.githubusercontent.com/DroitXenon/DroitXenon/output/github-snake.svg">
+    </td>
+    <td valign="middle">
+      <img width="390" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DroitXenon&layout=donut&langs_count=8&count_private=true&size_weight=0.1&count_weight=0.9&bg_color=0C0C0C&title_color=3FB950&text_color=E6E6E6&icon_color=04F2F7&hide_border=true">
+    </td>
+  </tr>
+</table>
