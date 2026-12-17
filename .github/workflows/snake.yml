@@ -24,10 +24,10 @@ jobs:
           outputs: |
             dist/github-snake.svg?color_snake=#3FB950&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
 
-      - name: Fetch trophies in terminal colors (without Issues)
+      - name: Fetch B-rank-and-above trophies in terminal colors
         run: |
           mkdir -p dist
-          curl -fsSL --retry 3 "https://github-trophies.vercel.app/?username=${{ github.repository_owner }}&theme=matrix&no-frame=true&margin-w=8&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" \
+          curl -fsSL --retry 3 "https://github-trophies.vercel.app/?username=${{ github.repository_owner }}&theme=matrix&no-frame=true&margin-w=8&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B" \
             | python3 .github/scripts/trophies.py > dist/trophies.svg
           grep -q "<svg" dist/trophies.svg
 

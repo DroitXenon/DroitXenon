@@ -1,11 +1,11 @@
-"""Recolor github-profile-trophy's matrix theme to the terminal palette and drop unwanted trophies.
+"""Recolor github-profile-trophy's matrix theme to the terminal palette and optionally drop trophies by title.
 
 Reads the SVG on stdin and writes the result to stdout.
 """
 import re
 import sys
 
-DROP = {"Issues"}
+DROP = set()  # card titles to hide; ranks are filtered in the request instead
 COLORS = {
     "#00ff00": "#3FB950",  # titles and rank letters
     "#00cc00": "#E6E6E6",  # descriptions
