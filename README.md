@@ -1,5 +1,25 @@
 <p align="center">
-  <a href="https://droitxenon.com"><img width="100%" alt="Terminal session: whoami, cat about.txt, echo $MOTTO" src="assets/terminal.svg"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
+    <img width="100%" alt="Justin Jun-Tao Wang" src="assets/title-light.svg">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=22&pause=1000&color=04F2F7&center=true&vCenter=true&random=false&width=520&lines=Imperial+College+London+CS+Student;Electronics+Enthusiast;Perfectionist">
+      <img alt="Imperial College London CS Student, Electronics Enthusiast, Perfectionist" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=22&pause=1000&color=0A7E8C&center=true&vCenter=true&random=false&width=520&lines=Imperial+College+London+CS+Student;Electronics+Enthusiast;Perfectionist">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://droitxenon.com"><img width="340" alt="Visit droitxenon.com" src="assets/visit-button.svg"></a>
+</p>
+
+<p align="center">
+  <a href="https://droitxenon.com"><img width="100%" alt="Terminal session: whoami, cat about.txt" src="assets/terminal.svg"></a>
 </p>
 
 ### `~/stack`
@@ -133,7 +153,7 @@
 ### `~/stats`
 
 <p align="center">
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DroitXenon&layout=donut&langs_count=8&include_all_commits=true&count_private=true&size_weight=0.1&count_weight=0.9&bg_color=0C0C0C&title_color=3FB950&text_color=E6E6E6&icon_color=04F2F7&hide_border=true">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DroitXenon&layout=donut&card_width=670&langs_count=8&include_all_commits=true&count_private=true&size_weight=0.1&count_weight=0.9&bg_color=0C0C0C&title_color=3FB950&text_color=E6E6E6&icon_color=04F2F7&hide_border=true">
 </p>
 
 <p align="center">
@@ -149,5 +169,3 @@
 <p align="center">
   <img alt="GitHub trophies" src="https://github-trophies.vercel.app/?username=DroitXenon&theme=darkhub&no-frame=true&margin-w=8&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C">
 </p>
-
-<p align="center"><code>[process completed]</code> &nbsp;·&nbsp; <a href="https://droitxenon.com">droitxenon.com</a></p>
